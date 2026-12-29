@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Linh-1205/blox-fruit/refs/heads/main/dist/BF.lua"))()
